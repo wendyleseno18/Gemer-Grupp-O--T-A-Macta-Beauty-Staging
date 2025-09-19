@@ -19,7 +19,7 @@ function App() {
   let InstanceId_ReviewsTab = "";
 
   //Product ID
-  let ProductId = "525";
+  let ProductId = "38320";
 
   //Clipboard text here.
   let ClipBoardHeading = "Follow these steps to add this";
